@@ -1,0 +1,23 @@
+# 核心数据处理
+numpy
+pandas
+
+# 音频处理与下载
+librosa
+yt-dlp
+
+# 机器学习与降维
+scikit-learn
+umap-learn
+tqdm
+
+# 深度学习 (TensorFlow 2.x)
+tensorflow
+tensorflow-hub
+
+# 网络请求
+requests
+
+# 数据可视化
+matplotlib
+seaborn

@@ -1,0 +1,27 @@
+# 核心基础
+pandas
+numpy
+matplotlib
+tqdm
+pillow
+opencv-python
+
+# 网络与抓取
+requests
+beautifulsoup4
+curl_cffi
+undetected-chromedriver
+
+# 深度学习与数据科学
+torch
+torchvision
+torchaudio
+open_clip_torch
+umap-learn
+
+# 可视化与交互
+gradio
+plotly
+kaleido
+ipywidgets
+bokeh

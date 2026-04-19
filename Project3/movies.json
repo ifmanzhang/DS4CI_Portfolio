@@ -1,0 +1,124 @@
+{
+    "visual_edge_cases" :[
+        
+        "Blade Runner", 
+        "Blade Runner 2049", "Akira", "Ghost in the Shell", "TRON: Legacy", 
+        "The Matrix", "Enter the Void", "The Neon Demon", "Good Time", "Uncut Gems", 
+        "Drive", "Only God Forgives", "Mandy", "Spring Breakers", "Suspiria (2018)", 
+        "Atomic Blonde", "John Wick", "Chungking Express", "Fallen Angels", "Climax", 
+        "Color Out of Space", "Beyond the Black Rainbow", "Liquid Sky", "The Fifth Element", "Dark City", 
+        "Tetsuo: The Iron Man", "Titane", "Possessor", "Infinity Pool", "Under the Skin", 
+        "Annihilation", "Ex Machina", "Her", "Videodrome", "Cosmopolis", 
+        "Alita: Battle Angel", "Ready Player One", "Dredd", "Mute", "Anon", 
+        "Paprika", "Redline", "Upgrade", "Hardcore Henry", "Nerve", 
+        "Strange Days", "The Zero Theorem", "Crimes of the Future", "Thief", "Belly",
+
+
+        "The Third Man", "Citizen Kane", "Touch of Evil", "The Night of the Hunter", "Sin City", 
+        "Sin City: A Dame to Kill For", "The Lighthouse", "Pi", "Eraserhead", "Roma", 
+        "Cold War", "Schindler's List", "The Tragedy of Macbeth", "Raging Bull", "Persona", 
+        "The Seventh Seal", "8½", "M", "Metropolis", "Nosferatu", 
+        "Double Indemnity", "The Maltese Falcon", "Out of the Past", "Sunset Boulevard", "Sweet Smell of Success", 
+        "The Big Sleep", "In a Lonely Place", "Strangers on a Train", "Notorious", "Rebecca", 
+        "Shadow of a Doubt", "The Cabinet of Dr. Caligari", "Ivan the Terrible", "The Elephant Man", "Manhattan", 
+        "Rumble Fish", "Down by Law", "Dead Man", "The Man Who Wasn't There", "Good Night, and Good Luck", 
+        "Frances Ha", "The White Ribbon", "Ida", "The Artist", "Nebraska", 
+        "Mank", "Belfast", "C'mon C'mon", "Passing", "A Girl Walks Home Alone at Night",
+
+        
+        "The Grand Budapest Hotel", "The French Dispatch", "Asteroid City", "Moonrise Kingdom", "The Royal Tenenbaums", 
+        "Fantastic Mr. Fox", "Isle of Dogs", "The Life Aquatic with Steve Zissou", "Rushmore", "Bottle Rocket", 
+        "The Darjeeling Limited", "Amélie", "The Umbrellas of Cherbourg", "The Young Girls of Rochefort", "Playtime", 
+        "Mon Oncle", "Tampopo", "Daisies", "Submarine", "Marie Antoinette", 
+        "The Virgin Suicides", "Lost in Translation", "Somewhere", "The Florida Project", "Tangerine", 
+        "Edward Scissorhands", "Pleasantville", "The Truman Show", "Napoleon Dynamite", "Little Miss Sunshine", 
+        "Juno", "Me and Earl and the Dying Girl", "Paddington", "Paddington 2", "Emma.", 
+        "Clueless", "Legally Blonde", "But I'm a Cheerleader", "Punch-Drunk Love", "Magnolia", 
+        "Phantom Thread", "A Single Man", "Nocturnal Animals", "The Fall", "MirrorMask", 
+        "The Science of Sleep", "Mood Indigo", "Delicatessen", "The City of Lost Children", "Amadeus",
+
+        
+        "Suspiria", "Inferno", "Tenebrae", "Deep Red", "Blood and Black Lace", 
+        "The Bird with the Crystal Plumage", "A Bay of Blood", "Don't Look Now", "The Holy Mountain", "El Topo", 
+        "The Color of Pomegranates", "Hero", "Raise the Red Lantern", "House of Flying Daggers", "Curse of the Golden Flower", 
+        "Shadow", "Cries and Whispers", "The Cook, the Thief, His Wife & Her Lover", "A Clockwork Orange", "The Shining", 
+        "2001: A Space Odyssey", "Eyes Wide Shut", "Barry Lyndon", "Stalker", "Solaris", 
+        "The Mirror", "Nostalghia", "The Sacrifice", "Ran", "Kagemusha", 
+        "Dreams", "Mishima: A Life in Four Chapters", "The Last Emperor", "Memoirs of a Geisha", "In the Mood for Love", 
+        "2046", "Days of Being Wild", "As Tears Go By", "Happy Together", "The Handmaiden", 
+        "Oldboy", "Sympathy for Lady Vengeance", "Thirst", "Decision to Leave", "Spring, Summer, Fall, Winter... and Spring", 
+        "Let the Right One In", "Midsommar", "Hereditary", "The Witch", "Midsommar",
+
+        
+        "The Revenant", "Days of Heaven", "The Tree of Life", "The New World", "Badlands", 
+        "The Thin Red Line", "Knight of Cups", "Song to Song", "A Hidden Life", "Nomadland", 
+        "The Rider", "Portrait of a Lady on Fire", "Petite Maman", "Call Me by Your Name", "Bones and All", 
+        "First Cow", "Certain Women", "Meek's Cutoff", "Wendy and Lucy", "Red Rocket", 
+        "American Honey", "Fish Tank", "Wuthering Heights", "Catch Me Daddy", "The Assassination of Jesse James by the Coward Robert Ford", 
+        "True Grit", "No Country for Old Men", "There Will Be Blood", "Brokeback Mountain", "Babel", 
+        "Amores Perros", "21 Grams", "Biutiful", "Birdman", "Gravity", 
+        "Children of Men", "Y Tu Mamá También", "Pan's Labyrinth", "The Shape of Water", "Nightmare Alley", 
+        "Hellboy", "Blade II", "Pacific Rim", "Crimson Peak", "The Devil's Backbone", 
+        "Cronos", "Atonement", "Pride & Prejudice", "Darkest Hour", "Hanna",
+
+        
+        "Un Chien Andalou", "L'Age d'Or", "Meshes of the Afternoon", "The Blood of a Poet", "Orpheus", 
+        "Beauty and the Beast", "Juliet of the Spirits", "Satyricon", "Amarcord", "City of Women", 
+        "The Discreet Charm of the Bourgeoisie", "Belle de Jour", "That Obscure Object of Desire", "The Phantom of Liberty", "Blue Velvet", 
+        "Wild at Heart", "Lost Highway", "Mulholland Drive", "Inland Empire", "Twin Peaks: Fire Walk with Me", 
+        "Naked Lunch", "Crash", "Spider", "A History of Violence", "Eastern Promises", 
+        "Maps to the Stars", "Santa Sangre", "The Dance of Reality", "Endless Poetry", "Brazil", 
+        "12 Monkeys", "Time Bandits", "Fear and Loathing in Las Vegas", "The Imaginarium of Doctor Parnassus", "Tideland", 
+        "Synecdoche, New York", "Anomalisa", "I'm Thinking of Ending Things", "Being John Malkovich", "Adaptation", 
+        "Eternal Sunshine of the Spotless Mind", "Waking Life", "A Scanner Darkly", "Boyhood", "Slacker", 
+        "Dazed and Confused", "Everybody Wants Some!!", "Before Sunrise", "Before Sunset", "Before Midnight",
+
+        
+        "City of God", "The Battle of Algiers", "Gomorrah", "La Haine", "Requiem for a Dream", 
+        "Black Swan", "The Wrestler", "Mother!", "Saving Private Ryan", "The Hurt Locker", 
+        "Zero Dark Thirty", "Captain Phillips", "United 93", "The Bourne Supremacy", "The Bourne Ultimatum", 
+        "Green Zone", "Unstoppable", "Man on Fire", "Domino", "Son of Saul", 
+        "Rosetta", "The Child", "Two Days, One Night", "4 Months, 3 Weeks and 2 Days", "The Death of Mr. Lazarescu", 
+        "Leviathan", "Loveless", "The Return", "Heaven Knows What", "Daddy Longlegs", 
+        "Frownland", "The Blair Witch Project", "Cloverfield", "[REC]", "Paranormal Activity", 
+        "Chronicle", "District 9", "End of Watch", "Crank", "Crank: High Voltage", 
+        "Hardcore Henry", "Victoria", "Russian Ark", "Birdman", "1917", 
+        "Macbeth", "Snowtown", "Nitram", "The True History of the Kelly Gang", "Festen",
+
+        
+        "300", "Speed Racer", "Avatar", "Avatar: The Way of Water", "The Matrix Reloaded", 
+        "The Matrix Revolutions", "The Matrix Resurrections", "Tron", "Spider-Man: Into the Spider-Verse", "Spider-Man: Across the Spider-Verse", 
+        "The Mitchells vs. the Machines", "Puss in Boots: The Last Wish", "Teenage Mutant Ninja Turtles: Mutant Mayhem", "Nimona", "The Lego Movie", 
+        "The Lego Batman Movie", "Kubo and the Two Strings", "Coraline", "ParaNorman", "The Boxtrolls", 
+        "Missing Link", "Wallace & Gromit: The Curse of the Were-Rabbit", "Chicken Run", "Mary and Max", "Mad God", 
+        "Loving Vincent", "The Wolf House", "Waltz with Bashir", "Persepolis", "The Red Turtle", 
+        "I Lost My Body", "Flee", "Tower", "Apollo 10 1/2: A Space Age Childhood", "Who Framed Roger Rabbit", 
+        "Space Jam", "Looney Tunes: Back in Action", "Mary Poppins", "Bedknobs and Broomsticks", "Klaus", 
+        "Wolfwalkers", "Song of the Sea", "The Secret of Kells", "The Breadwinner", "Spider-Man: Beyond the Spider-Verse", 
+        "Guillermo del Toro's Pinocchio", "The Nightmare Before Christmas", "Corpse Bride", "Frankenweenie", "James and the Giant Peach",
+
+        
+        "Lawrence of Arabia", "Dune: Part One", "Dune: Part Two", "Mad Max: Fury Road", "Mad Max 2: The Road Warrior", 
+        "Furiosa: A Mad Max Saga", "Interstellar", "The Martian", "Sunshine", "Moon", 
+        "Ad Astra", "High Life", "The Hateful Eight", "The Lord of the Rings: The Fellowship of the Ring", "The Lord of the Rings: The Two Towers", 
+        "The Lord of the Rings: The Return of the King", "The Hobbit: An Unexpected Journey", "The Hobbit: The Desolation of Smaug", "The Hobbit: The Battle of the Five Armies", "Gladiator", 
+        "Braveheart", "Kingdom of Heaven", "Troy", "Alexander", "The Northman", 
+        "Valhalla Rising", "Aguirre, the Wrath of God", "Fitzcarraldo", "Apocalypse Now", "Platoon", 
+        "Full Metal Jacket", "The Deer Hunter", "Dunkirk", "All Quiet on the Western Front", "The Bridge on the River Kwai", 
+        "Out of Africa", "The English Patient", "Seven Years in Tibet", "Kundun", "Crouching Tiger, Hidden Dragon", 
+        "The Revenant", "Into the Wild", "Everest", "The Grey", "Wind River", 
+        "The Thing", "The Day After Tomorrow", "Waterworld", "Snowpiercer", "The Road",
+
+        
+        "Once Upon a Time in Hollywood", "Licorice Pizza", "Boogie Nights", "Inherent Vice", "Hard Eight", 
+        "The Nice Guys", "Kiss Kiss Bang Bang", "La La Land", "Babylon", "American Hustle", 
+        "Joker", "Taxi Driver", "The King of Comedy", "Mean Streets", "Goodfellas", 
+        "Casino", "The Wolf of Wall Street", "The Irishman", "Killers of the Flower Moon", "Pulp Fiction", 
+        "Jackie Brown", "Kill Bill: Vol. 1", "Kill Bill: Vol. 2", "Death Proof", "Inglourious Basterds", 
+        "Django Unchained", "Reservoir Dogs", "True Romance", "Natural Born Killers", "The French Connection", 
+        "Dirty Harry", "Bullitt", "The Getaway", "Straw Dogs", "The Wild Bunch", 
+        "McCabe & Mrs. Miller", "The Long Goodbye", "Nashville", "3 Women", "The Player", 
+        "Short Cuts", "Gosford Park", "A Prairie Home Companion", "Midnight in Paris", "Hail, Caesar!", 
+        "Inside Llewyn Davis", "O Brother, Where Art Thou?", "Fargo", "The Big Lebowski", "Barton Fink"
+    ]
+}

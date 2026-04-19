@@ -1,0 +1,15 @@
+requests
+beautifulsoup4
+yt-dlp
+librosa
+numpy
+pandas
+scipy
+scikit-learn
+statsmodels
+tensorflow
+tensorflow-hub
+umap-learn
+matplotlib
+seaborn
+tqdm
